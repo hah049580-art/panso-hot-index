@@ -72,8 +72,8 @@
 | 66 | **MATLAB数学建模教程** | 79 条 | 收录MATLAB基础语法、数据可视化、信号处理与数模国赛美赛资料包。 | [前往云搜 →](https://panso.xin/hot/ziliao-matlab.html) |
 | 67 | **WPS高效办公实战技巧** | 91 条 | 汇集WPS文字排版、表格函数透视与演示模板等职场办公效率提升合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-wps.html) |
 | 68 | **摄影后期Lightroom调色** | 72 条 | 整理人像风光摄影构图、Lightroom/Capture One调色预设与修图教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-lightroom.html) |
-| 69 | **吉他零基础自学教程谱** | 1 条 | 收录民谣吉他弹唱入门视频、指弹技巧课程与热门流行歌曲高清吉他谱。 | [前往云搜 →](https://panso.xin/hot/ziliao-jita.html) |
-| 70 | **钢琴零基础入门与曲谱** | 2 条 | 汇总拜厄、车尔尼、哈农练习曲教学视频与经典流行钢琴五线谱简谱合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-gangqin.html) |
+| 69 | **吉他零基础自学教程谱** | 19 条 | 收录民谣吉他弹唱入门视频、指弹技巧课程与热门流行歌曲高清吉他谱。 | [前往云搜 →](https://panso.xin/hot/ziliao-jita.html) |
+| 70 | **钢琴零基础入门与曲谱** | 37 条 | 汇总拜厄、车尔尼、哈农练习曲教学视频与经典流行钢琴五线谱简谱合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-gangqin.html) |
 | 71 | **居家健身减脂塑形跟练** | 60 条 | 整理科学力量训练计划、帕梅拉/体态矫正与减脂饮食指南视频合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-jianshen.html) |
 | 72 | **家装室内设计与CAD图纸** | 20 条 | 收录现代极简/原木风全屋装修避坑清单、施工标准图集与软装搭配方案。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhuangxiu.html) |
 | 73 | **经济学与商业经典书单** | 86 条 | 聚合曼昆经济学原理、微观宏观教材及高分财经商业管理PDF/EPUB电子书。 | [前往云搜 →](https://panso.xin/hot/ziliao-jingjixue.html) |
