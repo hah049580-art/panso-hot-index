@@ -2,183 +2,183 @@
 
 > 官网直达：[**盘搜 panso.xin**](https://panso.xin/) · [云盘搜热门专题](https://panso.xin/hot/) · [全站热搜榜](https://panso.xin/hot/resou.html) · [每日实时入库](https://panso.xin/z/) · [RSS订阅](https://panso.xin/feed.xml)
 >
-> 本仓库每日自动同步 [**盘搜（云搜 panso.xin）**](https://panso.xin/) 实时聚合的百度热搜影视榜、豆瓣高分榜、B站国创/番剧榜及考研考公编程资料公开网盘索引（仅聚合公开分享索引，免注册、无弹窗广告，支持一键转存）。当前已收录 **1135 个专题**，最近同步：`2026-12-17 00:15`。
+> 本仓库每日自动同步 [**盘搜（云搜 panso.xin）**](https://panso.xin/) 实时聚合的百度热搜影视榜、豆瓣高分榜、B站国创/番剧榜及考研考公编程资料公开网盘索引（仅聚合公开分享索引，免注册、无弹窗广告，支持一键转存）。当前已收录 **1155 个专题**，最近同步：`2026-12-17 12:15`。
 
 ## 🔥 今日全站飙升热榜（2026-12-17）
 
 | 排名 | 频道 | 热门作品 / 关键词 | 有效线索 | 云搜实时专题 |
 | :---: | :---: | :--- | :---: | :--- |
-| #1 | 电视剧 | **风生水起** | 179 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianshiju-66b7146a1b.html) |
-| #2 | 电视剧 | **此刻的生活** | 137 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianshiju-c272e00214.html) |
-| #3 | 电影 | **守护星** | 32 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianying-2de3986250.html) |
-| #4 | 电影 | **丢失的圣诞礼物** | 31 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianying-524aaac2ab.html) |
-| #5 | 短剧 | **重启人生** | 68 条 | [查看百度/夸克合集 →](https://panso.xin/hot/duanju-2a516a85fe.html) |
-| #6 | 短剧 | **我拿真心试人心** | 2 条 | [查看百度/夸克合集 →](https://panso.xin/hot/duanju-f6dafa1999.html) |
-| #7 | 动漫 | **愚者之夜** | 1 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dongman-19f5a52ce4.html) |
-| #8 | 动漫 | **JOJO的奇妙冒险 飙马野郎** | 7 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dongman-75200ab333.html) |
+| #1 | 电视剧 | **谎言** | 235 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianshiju-417f5bc91b.html) |
+| #2 | 电视剧 | **雪中悍刀行** | 139 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianshiju-22f1b13ade.html) |
+| #3 | 电影 | **人性本兽** | 105 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianying-835ab6f4e1.html) |
+| #4 | 电影 | **火柴盒大电影** | 95 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dianying-43b1d07447.html) |
+| #5 | 短剧 | **大事件** | 84 条 | [查看百度/夸克合集 →](https://panso.xin/hot/duanju-69b8ce054e.html) |
+| #6 | 短剧 | **萧尘深入群山以礼破局** | 2 条 | [查看百度/夸克合集 →](https://panso.xin/hot/duanju-8881a86025.html) |
+| #7 | 动漫 | **愚者之夜** | 36 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dongman-19f5a52ce4.html) |
+| #8 | 动漫 | **魔法骑士雷阿斯** | 24 条 | [查看百度/夸克合集 →](https://panso.xin/hot/dongman-12a77b7047.html) |
 
 ## 📂 各频道精选实时榜单
 
-### 热播电视剧（共 158 个专题 · [查看完整列表](docs/dianshiju.md) · [官网频道](https://panso.xin/hot/dianshiju.html)）
+### 热播电视剧（共 168 个专题 · [查看完整列表](docs/dianshiju.md) · [官网频道](https://panso.xin/hot/dianshiju.html)）
 
-- [风生水起](https://panso.xin/hot/dianshiju-66b7146a1b.html) — 百度/夸克实时收录 179 条
-- [此刻的生活](https://panso.xin/hot/dianshiju-c272e00214.html) — 百度/夸克实时收录 137 条
-- [新聊斋](https://panso.xin/hot/dianshiju-7dc2ba0452.html) — 百度/夸克实时收录 59 条
-- [12 12 12](https://panso.xin/hot/dianshiju-d1df40ef08.html) — 百度/夸克实时收录 45 条
-- [第五名发家](https://panso.xin/hot/dianshiju-72e06ff7b3.html) — 百度/夸克实时收录 57 条
-- [银翼杀手2099](https://panso.xin/hot/dianshiju-763c615071.html) — 百度/夸克实时收录 26 条
-- [镶金理想](https://panso.xin/hot/dianshiju-01b95a5b99.html) — 百度/夸克实时收录 8 条
-- [波西·杰克逊 第三季](https://panso.xin/hot/dianshiju-3f411a0d02.html) — 百度/夸克实时收录 4 条
-- [好女儿](https://panso.xin/hot/dianshiju-5dd9c4eab3.html) — 百度/夸克实时收录 3 条
-- [黄蜂 第四季](https://panso.xin/hot/dianshiju-9a5e54a25c.html) — 百度/夸克实时收录 2 条
-- [九门](https://panso.xin/hot/dianshiju-40fbac77a9.html) — 百度/夸克实时收录 82 条
-- [非份之罪](https://panso.xin/hot/dianshiju-3ec33ace5c.html) — 百度/夸克实时收录 3 条
-- [这一秒过火](https://panso.xin/hot/dianshiju-a9e5b7599c.html) — 百度/夸克实时收录 18 条
-- [百花杀](https://panso.xin/hot/dianshiju-1002958140.html) — 百度/夸克实时收录 12 条
-- [天才，女友](https://panso.xin/hot/dianshiju-2e6b679451.html) — 百度/夸克实时收录 2 条
-- [御廷谣](https://panso.xin/hot/dianshiju-67ce519993.html) — 百度/夸克实时收录 15 条
-- [小芳](https://panso.xin/hot/dianshiju-8f7ca98cd4.html) — 百度/夸克实时收录 77 条
-- [雀骨](https://panso.xin/hot/dianshiju-7ac65ecb2d.html) — 百度/夸克实时收录 67 条
-- [悬案](https://panso.xin/hot/dianshiju-08c30814e2.html) — 百度/夸克实时收录 83 条
-- [人鱼](https://panso.xin/hot/dianshiju-777d1071e0.html) — 百度/夸克实时收录 79 条
+- [谎言](https://panso.xin/hot/dianshiju-417f5bc91b.html) — 百度/夸克实时收录 235 条
+- [雪中悍刀行](https://panso.xin/hot/dianshiju-22f1b13ade.html) — 百度/夸克实时收录 139 条
+- [好好生活](https://panso.xin/hot/dianshiju-b0fc03a464.html) — 百度/夸克实时收录 87 条
+- [文武](https://panso.xin/hot/dianshiju-c078dd9d09.html) — 百度/夸克实时收录 119 条
+- [天赋](https://panso.xin/hot/dianshiju-db098c9d0d.html) — 百度/夸克实时收录 84 条
+- [不为人知的故事](https://panso.xin/hot/dianshiju-16911ba0e3.html) — 百度/夸克实时收录 94 条
+- [云初令](https://panso.xin/hot/dianshiju-c8600c74a1.html) — 百度/夸克实时收录 77 条
+- [风生水起](https://panso.xin/hot/dianshiju-66b7146a1b.html) — 百度/夸克实时收录 99 条
+- [朝九晚六](https://panso.xin/hot/dianshiju-430aa549ba.html) — 百度/夸克实时收录 88 条
+- [隐瞒之事](https://panso.xin/hot/dianshiju-694d9bc73b.html) — 百度/夸克实时收录 58 条
+- [火旺](https://panso.xin/hot/dianshiju-bef2afad64.html) — 百度/夸克实时收录 78 条
+- [古乐风华录](https://panso.xin/hot/dianshiju-19718bda0b.html) — 百度/夸克实时收录 58 条
+- [12 12 12](https://panso.xin/hot/dianshiju-d1df40ef08.html) — 百度/夸克实时收录 47 条
+- [第五名发家](https://panso.xin/hot/dianshiju-72e06ff7b3.html) — 百度/夸克实时收录 47 条
+- [BOSS的甜蜜诱惑](https://panso.xin/hot/dianshiju-5094e6e5d5.html) — 百度/夸克实时收录 43 条
+- [神的测验](https://panso.xin/hot/dianshiju-2be1815cf8.html) — 百度/夸克实时收录 46 条
+- [第二个信号](https://panso.xin/hot/dianshiju-8712bef0b3.html) — 百度/夸克实时收录 40 条
+- [火场追凶](https://panso.xin/hot/dianshiju-2007cfab23.html) — 百度/夸克实时收录 45 条
+- [新聊斋](https://panso.xin/hot/dianshiju-7dc2ba0452.html) — 百度/夸克实时收录 38 条
+- [冬季](https://panso.xin/hot/dianshiju-e10e621b8f.html) — 百度/夸克实时收录 36 条
 
-### 4K高清电影（共 139 个专题 · [查看完整列表](docs/dianying.md) · [官网频道](https://panso.xin/hot/dianying.html)）
+### 4K高清电影（共 142 个专题 · [查看完整列表](docs/dianying.md) · [官网频道](https://panso.xin/hot/dianying.html)）
 
-- [守护星](https://panso.xin/hot/dianying-2de3986250.html) — 百度/夸克实时收录 32 条
-- [丢失的圣诞礼物](https://panso.xin/hot/dianying-524aaac2ab.html) — 百度/夸克实时收录 31 条
-- [干一票大的](https://panso.xin/hot/dianying-5368ebf74f.html) — 百度/夸克实时收录 23 条
-- [海豹小子](https://panso.xin/hot/dianying-ba47017f08.html) — 百度/夸克实时收录 29 条
-- [风雪同舟](https://panso.xin/hot/dianying-44c32a0aea.html) — 百度/夸克实时收录 20 条
-- [以他人之名](https://panso.xin/hot/dianying-70316f17e1.html) — 百度/夸克实时收录 12 条
-- [复仇者联盟5](https://panso.xin/hot/dianying-6a0a85c6ab.html) — 百度/夸克实时收录 3 条
-- [鬼影战士](https://panso.xin/hot/dianying-27cd8d5dda.html) — 百度/夸克实时收录 7 条
-- [高分电影](https://panso.xin/hot/dianying-3994bffb42.html) — 百度/夸克实时收录 51 条
-- [功夫女足](https://panso.xin/hot/dianying-f8f27c7d26.html) — 百度/夸克实时收录 26 条
-- [欢迎来龙餐馆](https://panso.xin/hot/dianying-29ba69022f.html) — 百度/夸克实时收录 54 条
-- [蜘蛛侠：崭新之日](https://panso.xin/hot/dianying-3386590c7d.html) — 百度/夸克实时收录 1 条
-- [奥德赛](https://panso.xin/hot/dianying-f1b7a0f7f0.html) — 百度/夸克实时收录 2 条
-- [八仙](https://panso.xin/hot/dianying-24eddb96aa.html) — 百度/夸克实时收录 90 条
-- [年会不能停2](https://panso.xin/hot/dianying-f2cecdf2d9.html) — 百度/夸克实时收录 1 条
-- [逃出绝命街](https://panso.xin/hot/dianying-ca294d989b.html) — 百度/夸克实时收录 1 条
-- [大唐妖探](https://panso.xin/hot/dianying-1904b0933b.html) — 百度/夸克实时收录 10 条
-- [去你的岛](https://panso.xin/hot/dianying-e49aebe4d6.html) — 百度/夸克实时收录 35 条
-- [想你了](https://panso.xin/hot/dianying-591a8cc05b.html) — 百度/夸克实时收录 43 条
-- [什么意思夫妇](https://panso.xin/hot/dianying-6f66471e3e.html) — 百度/夸克实时收录 20 条
+- [人性本兽](https://panso.xin/hot/dianying-835ab6f4e1.html) — 百度/夸克实时收录 105 条
+- [火柴盒大电影](https://panso.xin/hot/dianying-43b1d07447.html) — 百度/夸克实时收录 95 条
+- [金童](https://panso.xin/hot/dianying-a245c15763.html) — 百度/夸克实时收录 75 条
+- [偷天父子兵](https://panso.xin/hot/dianying-ff9bd24649.html) — 百度/夸克实时收录 75 条
+- [失控撞劫](https://panso.xin/hot/dianying-14bcde5264.html) — 百度/夸克实时收录 54 条
+- [鲸口脱险](https://panso.xin/hot/dianying-2ac6628a69.html) — 百度/夸克实时收录 58 条
+- [童话继姐妹](https://panso.xin/hot/dianying-67d32b7d50.html) — 百度/夸克实时收录 46 条
+- [克拉拉与太阳](https://panso.xin/hot/dianying-d790438da0.html) — 百度/夸克实时收录 35 条
+- [干一票大的](https://panso.xin/hot/dianying-5368ebf74f.html) — 百度/夸克实时收录 30 条
+- [非常治疗师](https://panso.xin/hot/dianying-8e84d57f45.html) — 百度/夸克实时收录 24 条
+- [泥面人](https://panso.xin/hot/dianying-5952d48100.html) — 百度/夸克实时收录 21 条
+- [海豹小子](https://panso.xin/hot/dianying-ba47017f08.html) — 百度/夸克实时收录 34 条
+- [超级倒霉日](https://panso.xin/hot/dianying-4c09903537.html) — 百度/夸克实时收录 18 条
+- [风雪同舟](https://panso.xin/hot/dianying-44c32a0aea.html) — 百度/夸克实时收录 21 条
+- [以他人之名](https://panso.xin/hot/dianying-70316f17e1.html) — 百度/夸克实时收录 4 条
+- [鬼影战士](https://panso.xin/hot/dianying-27cd8d5dda.html) — 百度/夸克实时收录 5 条
+- [卡西莫多：巴黎灵魂](https://panso.xin/hot/dianying-7120d26dcc.html) — 百度/夸克实时收录 3 条
+- [4k电影](https://panso.xin/hot/dianying-4c4da6479f.html) — 百度/夸克实时收录 3 条
+- [功夫女足](https://panso.xin/hot/dianying-f8f27c7d26.html) — 百度/夸克实时收录 23 条
+- [欢迎来龙餐馆](https://panso.xin/hot/dianying-29ba69022f.html) — 百度/夸克实时收录 26 条
 
-### 爆款短剧热榜（共 48 个专题 · [查看完整列表](docs/duanju.md) · [官网频道](https://panso.xin/hot/duanju.html)）
+### 爆款短剧热榜（共 46 个专题 · [查看完整列表](docs/duanju.md) · [官网频道](https://panso.xin/hot/duanju.html)）
 
-- [重启人生](https://panso.xin/hot/duanju-2a516a85fe.html) — 百度/夸克实时收录 68 条
-- [我拿真心试人心](https://panso.xin/hot/duanju-f6dafa1999.html) — 百度/夸克实时收录 2 条
-- [修仙万年回现代，我重振家](https://panso.xin/hot/duanju-14bba09acd.html) — 百度/夸克实时收录 2 条
-- [除夕夜，周小姐不再退让](https://panso.xin/hot/duanju-346a349cd5.html) — 百度/夸克实时收录 2 条
-- [逍遥剑尊](https://panso.xin/hot/duanju-2a9b2efe3b.html) — 百度/夸克实时收录 3 条
-- [狂枭归来，我的姐姐我来护](https://panso.xin/hot/duanju-c14550d74d.html) — 百度/夸克实时收录 2 条
-- [心声藏不住](https://panso.xin/hot/duanju-9c4b792281.html) — 百度/夸克实时收录 28 条
-- [渐入婚境](https://panso.xin/hot/duanju-907d2ac7db.html) — 百度/夸克实时收录 4 条
-- [闪婚八零，苗疆医女不好惹](https://panso.xin/hot/duanju-d366a0a105.html) — 百度/夸克实时收录 2 条
-- [爸妈再不恋爱，我就没了](https://panso.xin/hot/duanju-dabf71ca16.html) — 百度/夸克实时收录 2 条
-- [我的绝色女房东](https://panso.xin/hot/duanju-b07921c040.html) — 百度/夸克实时收录 17 条
-- [叶枫的传奇人生](https://panso.xin/hot/duanju-bf4e95877f.html) — 百度/夸克实时收录 1 条
-- [传奇续章](https://panso.xin/hot/duanju-b295b8d51b.html) — 百度/夸克实时收录 2 条
-- [传奇风华](https://panso.xin/hot/duanju-29e1e926f7.html) — 百度/夸克实时收录 1 条
-- [80后重塑商业潮](https://panso.xin/hot/duanju-e3184db716.html) — 百度/夸克实时收录 1 条
-- [秘书的征途](https://panso.xin/hot/duanju-00c641c304.html) — 百度/夸克实时收录 1 条
-- [重回巅峰](https://panso.xin/hot/duanju-ee861774da.html) — 百度/夸克实时收录 79 条
-- [厂妹别想逃](https://panso.xin/hot/duanju-85342ec955.html) — 百度/夸克实时收录 5 条
-- [西莞厂妹](https://panso.xin/hot/duanju-6a84392ea0.html) — 百度/夸克实时收录 6 条
-- [不漏声色的爱](https://panso.xin/hot/duanju-bd47814ee4.html) — 百度/夸克实时收录 16 条
+- [大事件](https://panso.xin/hot/duanju-69b8ce054e.html) — 百度/夸克实时收录 84 条
+- [萧尘深入群山以礼破局](https://panso.xin/hot/duanju-8881a86025.html) — 百度/夸克实时收录 2 条
+- [时间之神](https://panso.xin/hot/duanju-5190d134f1.html) — 百度/夸克实时收录 8 条
+- [她的柔情另有来处](https://panso.xin/hot/duanju-793971e4e8.html) — 百度/夸克实时收录 2 条
+- [我救的乞丐是财神](https://panso.xin/hot/duanju-c036ec13e6.html) — 百度/夸克实时收录 2 条
+- [我从炼狱归来](https://panso.xin/hot/duanju-18cff39463.html) — 百度/夸克实时收录 2 条
+- [湘江千里奔赴](https://panso.xin/hot/duanju-55ddc53fbb.html) — 百度/夸克实时收录 2 条
+- [馫的味道](https://panso.xin/hot/duanju-4f9e40745d.html) — 百度/夸克实时收录 2 条
+- [遥遥相照](https://panso.xin/hot/duanju-0e8409fd8c.html) — 百度/夸克实时收录 2 条
+- [他从仙山归来](https://panso.xin/hot/duanju-63c54b3ad1.html) — 百度/夸克实时收录 2 条
+- [余生只为你热烈](https://panso.xin/hot/duanju-43ef6f1275.html) — 百度/夸克实时收录 2 条
+- [纵横都市之屠龙少女](https://panso.xin/hot/duanju-53eed6ceb9.html) — 百度/夸克实时收录 2 条
+- [她一别两宽不回头](https://panso.xin/hot/duanju-1e65e4d1da.html) — 百度/夸克实时收录 2 条
+- [玄门大佬在娱乐圈爆红](https://panso.xin/hot/duanju-d9d32ce67e.html) — 百度/夸克实时收录 2 条
+- [亲爱的，那就是爱情](https://panso.xin/hot/duanju-6bccc38827.html) — 百度/夸克实时收录 4 条
+- [掌中鸾](https://panso.xin/hot/duanju-4cf1a8b5c7.html) — 百度/夸克实时收录 1 条
+- [陆先生每天都想官宣](https://panso.xin/hot/duanju-65878e99ff.html) — 百度/夸克实时收录 1 条
+- [婚姻的真相和抉择](https://panso.xin/hot/duanju-5ea7421e7d.html) — 百度/夸克实时收录 1 条
+- [第三方客户端](https://panso.xin/hot/duanju-31722d6547.html) — 百度/夸克实时收录 34 条
+- [全民修仙世界](https://panso.xin/hot/duanju-6fac78fc9f.html) — 百度/夸克实时收录 1 条
 
-### 热门国漫与日漫（共 81 个专题 · [查看完整列表](docs/dongman.md) · [官网频道](https://panso.xin/hot/dongman.html)）
+### 热门国漫与日漫（共 88 个专题 · [查看完整列表](docs/dongman.md) · [官网频道](https://panso.xin/hot/dongman.html)）
 
-- [光阴之外](https://panso.xin/hot/dongman-65289ffbbb.html) — 百度/夸克实时收录 99 条
-- [大王饶命3](https://panso.xin/hot/dongman-df6832e4a1.html) — 百度/夸克实时收录 44 条
+- [愚者之夜](https://panso.xin/hot/dongman-19f5a52ce4.html) — 百度/夸克实时收录 36 条
+- [魔法骑士雷阿斯](https://panso.xin/hot/dongman-12a77b7047.html) — 百度/夸克实时收录 24 条
+- [罗梅莉亚战记](https://panso.xin/hot/dongman-e20536f2c4.html) — 百度/夸克实时收录 24 条
+- [某暗部的少女共栖](https://panso.xin/hot/dongman-81e7fe7e3c.html) — 百度/夸克实时收录 22 条
+- [恶魔纹章](https://panso.xin/hot/dongman-d732d36caa.html) — 百度/夸克实时收录 14 条
+- [朱色的面具](https://panso.xin/hot/dongman-203c782ac5.html) — 百度/夸克实时收录 10 条
+- [冷淡的佐藤同学只对我撒娇](https://panso.xin/hot/dongman-b7a2397770.html) — 百度/夸克实时收录 5 条
+- [光阴之外](https://panso.xin/hot/dongman-65289ffbbb.html) — 百度/夸克实时收录 81 条
 - [一斩苍穹](https://panso.xin/hot/dongman-84d2450e79.html) — 百度/夸克实时收录 39 条
-- [沧元图](https://panso.xin/hot/dongman-bd79e459b0.html) — 百度/夸克实时收录 57 条
+- [大王饶命3](https://panso.xin/hot/dongman-df6832e4a1.html) — 百度/夸克实时收录 45 条
+- [沧元图](https://panso.xin/hot/dongman-bd79e459b0.html) — 百度/夸克实时收录 62 条
+- [择日飞升](https://panso.xin/hot/dongman-15a80e3d3e.html) — 百度/夸克实时收录 42 条
 - [妖神记 第九季](https://panso.xin/hot/dongman-9f6d70f0bb.html) — 百度/夸克实时收录 2 条
-- [择日飞升](https://panso.xin/hot/dongman-15a80e3d3e.html) — 百度/夸克实时收录 35 条
+- [光阴之外 年番1](https://panso.xin/hot/dongman-04e25cae39.html) — 百度/夸克实时收录 15 条
 - [茶啊二中 第六季](https://panso.xin/hot/dongman-5fc387f332.html) — 百度/夸克实时收录 11 条
-- [择天记](https://panso.xin/hot/dongman-9ad1e36848.html) — 百度/夸克实时收录 122 条
-- [愚者之夜](https://panso.xin/hot/dongman-19f5a52ce4.html) — 百度/夸克实时收录 1 条
-- [JOJO的奇妙冒险 飙马野郎](https://panso.xin/hot/dongman-75200ab333.html) — 百度/夸克实时收录 7 条
-- [学生会也有洞！](https://panso.xin/hot/dongman-c93ff8e852.html) — 百度/夸克实时收录 5 条
-- [相反的你和我](https://panso.xin/hot/dongman-d66b5df806.html) — 百度/夸克实时收录 1 条
-- [新世纪福音战士](https://panso.xin/hot/dongman-2928c47248.html) — 百度/夸克实时收录 85 条
-- [药屋少女的呢喃 第三季](https://panso.xin/hot/dongman-ff65862f5c.html) — 百度/夸克实时收录 62 条
-- [FX战士久留美](https://panso.xin/hot/dongman-22b3974a78.html) — 百度/夸克实时收录 25 条
-- [迷宫饭](https://panso.xin/hot/dongman-351288a638.html) — 百度/夸克实时收录 83 条
-- [穹庐下的魔女](https://panso.xin/hot/dongman-cd5cd58ee8.html) — 百度/夸克实时收录 17 条
-- [葬送的芙莉莲](https://panso.xin/hot/dongman-a68f2ba28b.html) — 百度/夸克实时收录 81 条
-- [你好、我是受心上人所托来做恋爱药的魔女。](https://panso.xin/hot/dongman-acd98a4160.html) — 百度/夸克实时收录 1 条
-- [黑色五叶草 第二季](https://panso.xin/hot/dongman-2f8c6390c8.html) — 百度/夸克实时收录 9 条
+- [择天记](https://panso.xin/hot/dongman-9ad1e36848.html) — 百度/夸克实时收录 79 条
+- [JOJO的奇妙冒险 飙马野郎](https://panso.xin/hot/dongman-75200ab333.html) — 百度/夸克实时收录 6 条
+- [学生会也有洞！](https://panso.xin/hot/dongman-c93ff8e852.html) — 百度/夸克实时收录 4 条
+- [相反的你和我](https://panso.xin/hot/dongman-d66b5df806.html) — 百度/夸克实时收录 31 条
+- [新世纪福音战士](https://panso.xin/hot/dongman-2928c47248.html) — 百度/夸克实时收录 91 条
 
-### 热门综艺纪录片（共 55 个专题 · [查看完整列表](docs/zongyi.md) · [官网频道](https://panso.xin/hot/zongyi.html)）
+### 热门综艺纪录片（共 62 个专题 · [查看完整列表](docs/zongyi.md) · [官网频道](https://panso.xin/hot/zongyi.html)）
 
+- [单排喜剧大赛](https://panso.xin/hot/zongyi-338ce544b8.html) — 百度/夸克实时收录 12 条
+- [太阳市集](https://panso.xin/hot/zongyi-b5e916d803.html) — 百度/夸克实时收录 11 条
+- [白种元的悲惨世界](https://panso.xin/hot/zongyi-94a555ac25.html) — 百度/夸克实时收录 11 条
+- [闪耀的恒星](https://panso.xin/hot/zongyi-76cf7212f8.html) — 百度/夸克实时收录 10 条
+- [芬兰租房生活](https://panso.xin/hot/zongyi-ae884a1862.html) — 百度/夸克实时收录 8 条
+- [你们说了算之里院来福战](https://panso.xin/hot/zongyi-3f0e28d593.html) — 百度/夸克实时收录 5 条
+- [快乐再出发·山海季](https://panso.xin/hot/zongyi-bd6acc836c.html) — 百度/夸克实时收录 4 条
+- [名侦探学院 第八季](https://panso.xin/hot/zongyi-b6910610a2.html) — 百度/夸克实时收录 19 条
+- [她的房间](https://panso.xin/hot/zongyi-74b89c35d0.html) — 百度/夸克实时收录 2 条
 - [哈哈哈哈哈 特别篇](https://panso.xin/hot/zongyi-01637e50e9.html) — 百度/夸克实时收录 1 条
 - [偏爱之恋2](https://panso.xin/hot/zongyi-9ff353f9c4.html) — 百度/夸克实时收录 6 条
-- [日落时分说爱你2](https://panso.xin/hot/zongyi-e2524409e7.html) — 百度/夸克实时收录 3 条
+- [日落时分说爱你2](https://panso.xin/hot/zongyi-e2524409e7.html) — 百度/夸克实时收录 30 条
 - [音乐缘计划3](https://panso.xin/hot/zongyi-653b32d2b0.html) — 百度/夸克实时收录 1 条
-- [哈哈哈哈哈 第五季](https://panso.xin/hot/zongyi-1bfc3cdd7c.html) — 百度/夸克实时收录 6 条
+- [哈哈哈哈哈 第五季](https://panso.xin/hot/zongyi-1bfc3cdd7c.html) — 百度/夸克实时收录 5 条
 - [宇宙闪烁请注意 第2季](https://panso.xin/hot/zongyi-fdbbed5b42.html) — 百度/夸克实时收录 3 条
-- [奔跑吧·大湾区篇](https://panso.xin/hot/zongyi-5c840a8d25.html) — 百度/夸克实时收录 9 条
-- [偏爱之恋](https://panso.xin/hot/zongyi-a3734f127f.html) — 百度/夸克实时收录 9 条
-- [现在就出发 第二季](https://panso.xin/hot/zongyi-92e269be24.html) — 百度/夸克实时收录 3 条
-- [花儿与少年·丝路季](https://panso.xin/hot/zongyi-78c1c9669f.html) — 百度/夸克实时收录 1 条
-- [粉雄救兵 第九季](https://panso.xin/hot/zongyi-08fdad03e5.html) — 百度/夸克实时收录 1 条
-- [喜剧之王单口季](https://panso.xin/hot/zongyi-bbccb70ae5.html) — 百度/夸克实时收录 87 条
-- [再见爱人 第四季](https://panso.xin/hot/zongyi-2c87e07479.html) — 百度/夸克实时收录 3 条
-- [喜人奇妙夜](https://panso.xin/hot/zongyi-fd1a190ad6.html) — 百度/夸克实时收录 89 条
-- [思想验证区域：The Community](https://panso.xin/hot/zongyi-0b913dde02.html) — 百度/夸克实时收录 1 条
-- [明星大侦探 第一季](https://panso.xin/hot/zongyi-bccf9cf828.html) — 百度/夸克实时收录 2 条
-- [克拉克森的农场 第三季](https://panso.xin/hot/zongyi-418ce4df00.html) — 百度/夸克实时收录 1 条
-- [快乐再出发](https://panso.xin/hot/zongyi-c48a79922a.html) — 百度/夸克实时收录 43 条
-- [十三邀 第一季](https://panso.xin/hot/zongyi-525d5a9f91.html) — 百度/夸克实时收录 1 条
-- [脱口秀和Ta的朋友们](https://panso.xin/hot/zongyi-574d337d9e.html) — 百度/夸克实时收录 28 条
+- [奔跑吧·大湾区篇](https://panso.xin/hot/zongyi-5c840a8d25.html) — 百度/夸克实时收录 10 条
+- [现在就出发 第二季](https://panso.xin/hot/zongyi-92e269be24.html) — 百度/夸克实时收录 24 条
+- [花儿与少年·丝路季](https://panso.xin/hot/zongyi-78c1c9669f.html) — 百度/夸克实时收录 3 条
+- [粉雄救兵 第九季](https://panso.xin/hot/zongyi-08fdad03e5.html) — 百度/夸克实时收录 2 条
+- [喜剧之王单口季](https://panso.xin/hot/zongyi-bbccb70ae5.html) — 百度/夸克实时收录 83 条
 
 ### 考研考公与编程学习资料（共 78 个专题 · [查看完整列表](docs/ziliao.md) · [官网频道](https://panso.xin/hot/ziliao.html)）
 
-- [2026考研英语](https://panso.xin/hot/ziliao-kaoyan-yingyu.html) — 百度/夸克实时收录 56 条
+- [2026考研英语](https://panso.xin/hot/ziliao-kaoyan-yingyu.html) — 百度/夸克实时收录 57 条
 - [2026考研政治](https://panso.xin/hot/ziliao-kaoyan-zhengzhi.html) — 百度/夸克实时收录 57 条
 - [2026考研数学](https://panso.xin/hot/ziliao-kaoyan-shuxue.html) — 百度/夸克实时收录 36 条
-- [2026公务员省考国考](https://panso.xin/hot/ziliao-gongwuyuan.html) — 百度/夸克实时收录 26 条
+- [2026公务员省考国考](https://panso.xin/hot/ziliao-gongwuyuan.html) — 百度/夸克实时收录 28 条
 - [CPA注册会计师](https://panso.xin/hot/ziliao-cpa.html) — 百度/夸克实时收录 41 条
 - [中级会计职称](https://panso.xin/hot/ziliao-kuaiji.html) — 百度/夸克实时收录 67 条
 - [法律职业资格考试](https://panso.xin/hot/ziliao-fakao.html) — 百度/夸克实时收录 44 条
 - [教师资格证](https://panso.xin/hot/ziliao-jiaozi.html) — 百度/夸克实时收录 6 条
-- [雅思托福备考](https://panso.xin/hot/ziliao-yasi-tuofu.html) — 百度/夸克实时收录 86 条
-- [英语四六级真题](https://panso.xin/hot/ziliao-siliuji.html) — 百度/夸克实时收录 64 条
+- [雅思托福备考](https://panso.xin/hot/ziliao-yasi-tuofu.html) — 百度/夸克实时收录 85 条
+- [英语四六级真题](https://panso.xin/hot/ziliao-siliuji.html) — 百度/夸克实时收录 74 条
 - [软考高级系统架构师](https://panso.xin/hot/ziliao-ruankao.html) — 百度/夸克实时收录 80 条
 - [Python编程教程](https://panso.xin/hot/ziliao-python.html) — 百度/夸克实时收录 78 条
-- [AI大模型教程](https://panso.xin/hot/ziliao-ai-llm.html) — 百度/夸克实时收录 71 条
+- [AI大模型教程](https://panso.xin/hot/ziliao-ai-llm.html) — 百度/夸克实时收录 80 条
 - [前端Vue React教程](https://panso.xin/hot/ziliao-frontend.html) — 百度/夸克实时收录 61 条
 - [PS教程与素材](https://panso.xin/hot/ziliao-ps.html) — 百度/夸克实时收录 76 条
 - [PR剪映剪辑教程](https://panso.xin/hot/ziliao-pr-jianying.html) — 百度/夸克实时收录 75 条
 - [AE影视后期模板](https://panso.xin/hot/ziliao-ae-moban.html) — 百度/夸克实时收录 50 条
-- [Office PPT模板](https://panso.xin/hot/ziliao-ppt-office.html) — 百度/夸克实时收录 80 条
+- [Office PPT模板](https://panso.xin/hot/ziliao-ppt-office.html) — 百度/夸克实时收录 81 条
 - [AutoCAD教程图纸](https://panso.xin/hot/ziliao-autocad.html) — 百度/夸克实时收录 40 条
-- [PDF电子书书单](https://panso.xin/hot/ziliao-dianzishu.html) — 百度/夸克实时收录 67 条
+- [PDF电子书书单](https://panso.xin/hot/ziliao-dianzishu.html) — 百度/夸克实时收录 93 条
 
-### 全站实时热搜词（共 576 个专题 · [查看完整列表](docs/resou.md) · [官网频道](https://panso.xin/hot/resou.html)）
+### 全站实时热搜词（共 571 个专题 · [查看完整列表](docs/resou.md) · [官网频道](https://panso.xin/hot/resou.html)）
 
-- [无声的回响](https://panso.xin/hot/resou-e8a098e041.html) — 百度/夸克实时收录 47 条
-- [网盘搜索](https://panso.xin/hot/resou-5733de0b47.html) — 百度/夸克实时收录 78 条
+- [无声的回响](https://panso.xin/hot/resou-e8a098e041.html) — 百度/夸克实时收录 44 条
+- [网盘搜索](https://panso.xin/hot/resou-5733de0b47.html) — 百度/夸克实时收录 76 条
 - [云盘](https://panso.xin/hot/resou-82f41f90e2.html) — 百度/夸克实时收录 91 条
 - [网盘搜](https://panso.xin/hot/resou-f86953169b.html) — 百度/夸克实时收录 4 条
 - [网盘搜索引擎](https://panso.xin/hot/resou-f62e0eacdf.html) — 百度/夸克实时收录 3 条
 - [百度云盘](https://panso.xin/hot/resou-f2848429a6.html) — 百度/夸克实时收录 4 条
 - [百度云](https://panso.xin/hot/resou-7333d9e043.html) — 百度/夸克实时收录 8 条
 - [欢迎来到龙餐馆](https://panso.xin/hot/resou-05bf90f6b5.html) — 百度/夸克实时收录 9 条
-- [谎言](https://panso.xin/hot/resou-658254a1ee.html) — 百度/夸克实时收录 8 条
 - [资源搜索引擎](https://panso.xin/hot/resou-0eeac6fae1.html) — 百度/夸克实时收录 70 条
 - [绍宋](https://panso.xin/hot/resou-13f16a5c76.html) — 百度/夸克实时收录 47 条
 - [兰香缘](https://panso.xin/hot/resou-b964387eec.html) — 百度/夸克实时收录 20 条
-- [诡秘之主](https://panso.xin/hot/resou-36c0b08af2.html) — 百度/夸克实时收录 82 条
-- [修罗武神](https://panso.xin/hot/resou-a8a05e10e5.html) — 百度/夸克实时收录 44 条
-- [极品家丁](https://panso.xin/hot/resou-d29f62e99b.html) — 百度/夸克实时收录 79 条
+- [诡秘之主](https://panso.xin/hot/resou-36c0b08af2.html) — 百度/夸克实时收录 75 条
+- [修罗武神](https://panso.xin/hot/resou-a8a05e10e5.html) — 百度/夸克实时收录 41 条
+- [极品家丁](https://panso.xin/hot/resou-d29f62e99b.html) — 百度/夸克实时收录 78 条
 - [太荒吞天诀](https://panso.xin/hot/resou-b684236cf2.html) — 百度/夸克实时收录 11 条
 - [全家偷听我心声杀疯了,我负责吃奶](https://panso.xin/hot/resou-2ab9e4592f.html) — 百度/夸克实时收录 7 条
 - [九星霸体诀](https://panso.xin/hot/resou-8aa3c576d5.html) — 百度/夸克实时收录 4 条
 - [绝世神尊](https://panso.xin/hot/resou-c32317d516.html) — 百度/夸克实时收录 5 条
-- [儒道至圣](https://panso.xin/hot/resou-31288b874f.html) — 百度/夸克实时收录 36 条
+- [儒道至圣](https://panso.xin/hot/resou-31288b874f.html) — 百度/夸克实时收录 37 条
+- [青山](https://panso.xin/hot/resou-e5f1b9c088.html) — 百度/夸克实时收录 76 条
 
 ## 🧭 实用网盘搜索指南
 
