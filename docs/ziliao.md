@@ -10,23 +10,23 @@
 | 4 | **2026公务员省考国考** | 24 条 | 聚合行测言语/判断/资料分析与申论范文真题百度网盘及夸克公开资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-gongwuyuan.html) |
 | 5 | **CPA注册会计师** | 41 条 | 包含CPA会计、审计、财管、税法、经济法、战略六科讲义与题库资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-cpa.html) |
 | 6 | **中级会计职称** | 68 条 | 涵盖中级会计实务、财务管理、经济法三科精讲视频与高频考点笔记。 | [前往云搜 →](https://panso.xin/hot/ziliao-kuaiji.html) |
-| 7 | **法律职业资格考试** | 45 条 | 整理法考客观题与主观题刑法、民法、行政法等核心学科网盘复习资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-fakao.html) |
-| 8 | **教师资格证** | 5 条 | 包含教资综合素质、教育知识与能力笔试真题及面试试讲模板资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-jiaozi.html) |
+| 7 | **法律职业资格考试** | 47 条 | 整理法考客观题与主观题刑法、民法、行政法等核心学科网盘复习资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-fakao.html) |
+| 8 | **教师资格证** | 7 条 | 包含教资综合素质、教育知识与能力笔试真题及面试试讲模板资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-jiaozi.html) |
 | 9 | **雅思托福备考** | 85 条 | 汇总剑桥雅思真题、听力口语机经与高分写作词汇网盘合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-yasi-tuofu.html) |
 | 10 | **英语四六级真题** | 64 条 | 收录大学英语四六级历年真题音频、翻译高频词与作文万能模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-siliuji.html) |
 | 11 | **软考高级系统架构师** | 80 条 | 汇总软考高级信息系统项目管理师与系统架构师历年真题与论文范文。 | [前往云搜 →](https://panso.xin/hot/ziliao-ruankao.html) |
-| 12 | **Python编程教程** | 78 条 | 精选Python零基础入门、爬虫、数据分析、自动化办公与AI实战视频教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-python.html) |
+| 12 | **Python编程教程** | 1 条 | 精选Python零基础入门、爬虫、数据分析、自动化办公与AI实战视频教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-python.html) |
 | 13 | **AI大模型教程** | 71 条 | 收录AI提示词工程、本地部署、Agent开发与主流AI工具实战学习资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-ai-llm.html) |
 | 14 | **前端Vue React教程** | 61 条 | 聚合HTML/CSS/JS、Vue3、React与TypeScript项目实战网盘教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-frontend.html) |
 | 15 | **PS教程与素材** | 76 条 | 提供Photoshop人像修图、电商海报设计教程及常用笔刷字体素材包。 | [前往云搜 →](https://panso.xin/hot/ziliao-ps.html) |
-| 16 | **PR剪映剪辑教程** | 75 条 | 收录Premiere与剪映短视频剪辑实战课程、转场音效与字幕模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-pr-jianying.html) |
+| 16 | **PR剪映剪辑教程** | 19 条 | 收录Premiere与剪映短视频剪辑实战课程、转场音效与字幕模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-pr-jianying.html) |
 | 17 | **AE影视后期模板** | 50 条 | 聚合After Effects片头特效、MG动画工程文件与插件教程网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-ae-moban.html) |
 | 18 | **Office PPT模板** | 81 条 | 汇总Word/Excel函数公式教程、年终总结与商务汇报精品PPT模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-ppt-office.html) |
 | 19 | **AutoCAD教程图纸** | 40 条 | 整理CAD建筑施工图、机械制图基础入门视频与常用图库模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-autocad.html) |
 | 20 | **PDF电子书书单** | 68 条 | 精选豆瓣高分文学、社科、经管与计算机经典EPUB/PDF电子书合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-dianzishu.html) |
 | 21 | **4K纪录片合集** | 76 条 | 聚合BBC、央视高分历史、自然与人文4K高清纪录片网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-jilupian.html) |
 | 22 | **倪海厦中医经典合集** | 90 条 | 整理倪海厦天纪、人纪、黄帝内经、伤寒论与针灸大成高清视频及讲义。 | [前往云搜 →](https://panso.xin/hot/ziliao-nihaisha.html) |
-| 23 | **一遍过与天星教育资料** | 89 条 | 汇总中学同步一遍过、天星教育金考卷与中高考专项刷题PDF网盘资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-yibianguo.html) |
+| 23 | **一遍过与天星教育资料** | 88 条 | 汇总中学同步一遍过、天星教育金考卷与中高考专项刷题PDF网盘资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-yibianguo.html) |
 | 24 | **一级建造师备考资料** | 29 条 | 涵盖一建法规、项目管理、工程经济及建筑/市政实务精讲课与历年真题。 | [前往云搜 →](https://panso.xin/hot/ziliao-yijian.html) |
 | 25 | **二级造价师备考资料** | 23 条 | 收录二级造价工程师基础与实务高频考点讲义、案例分析及真题解析。 | [前往云搜 →](https://panso.xin/hot/ziliao-erzao.html) |
 | 26 | **执业医师资格考试** | 38 条 | 整理临床/中医执业医师笔试与技能操作高频考点笔记及冲刺押题卷。 | [前往云搜 →](https://panso.xin/hot/ziliao-yishi.html) |
