@@ -16,14 +16,14 @@
 | 10 | **英语四六级真题** | 68 条 | 收录大学英语四六级历年真题音频、翻译高频词与作文万能模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-siliuji.html) |
 | 11 | **软考高级系统架构师** | 83 条 | 汇总软考高级信息系统项目管理师与系统架构师历年真题与论文范文。 | [前往云搜 →](https://panso.xin/hot/ziliao-ruankao.html) |
 | 12 | **Python编程教程** | 81 条 | 精选Python零基础入门、爬虫、数据分析、自动化办公与AI实战视频教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-python.html) |
-| 13 | **AI大模型教程** | 3 条 | 收录AI提示词工程、本地部署、Agent开发与主流AI工具实战学习资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-ai-llm.html) |
-| 14 | **前端Vue React教程** | 30 条 | 聚合HTML/CSS/JS、Vue3、React与TypeScript项目实战网盘教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-frontend.html) |
-| 15 | **PS教程与素材** | 74 条 | 提供Photoshop人像修图、电商海报设计教程及常用笔刷字体素材包。 | [前往云搜 →](https://panso.xin/hot/ziliao-ps.html) |
-| 16 | **PR剪映剪辑教程** | 84 条 | 收录Premiere与剪映短视频剪辑实战课程、转场音效与字幕模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-pr-jianying.html) |
+| 13 | **AI大模型教程** | 74 条 | 收录AI提示词工程、本地部署、Agent开发与主流AI工具实战学习资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-ai-llm.html) |
+| 14 | **前端Vue React教程** | 64 条 | 聚合HTML/CSS/JS、Vue3、React与TypeScript项目实战网盘教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-frontend.html) |
+| 15 | **PS教程与素材** | 84 条 | 提供Photoshop人像修图、电商海报设计教程及常用笔刷字体素材包。 | [前往云搜 →](https://panso.xin/hot/ziliao-ps.html) |
+| 16 | **PR剪映剪辑教程** | 75 条 | 收录Premiere与剪映短视频剪辑实战课程、转场音效与字幕模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-pr-jianying.html) |
 | 17 | **AE影视后期模板** | 55 条 | 聚合After Effects片头特效、MG动画工程文件与插件教程网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-ae-moban.html) |
 | 18 | **Office PPT模板** | 91 条 | 汇总Word/Excel函数公式教程、年终总结与商务汇报精品PPT模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-ppt-office.html) |
 | 19 | **AutoCAD教程图纸** | 44 条 | 整理CAD建筑施工图、机械制图基础入门视频与常用图库模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-autocad.html) |
-| 20 | **PDF电子书书单** | 74 条 | 精选豆瓣高分文学、社科、经管与计算机经典EPUB/PDF电子书合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-dianzishu.html) |
+| 20 | **PDF电子书书单** | 67 条 | 精选豆瓣高分文学、社科、经管与计算机经典EPUB/PDF电子书合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-dianzishu.html) |
 | 21 | **4K纪录片合集** | 77 条 | 聚合BBC、央视高分历史、自然与人文4K高清纪录片网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-jilupian.html) |
 | 22 | **倪海厦中医经典合集** | 90 条 | 整理倪海厦天纪、人纪、黄帝内经、伤寒论与针灸大成高清视频及讲义。 | [前往云搜 →](https://panso.xin/hot/ziliao-nihaisha.html) |
 | 23 | **一遍过与天星教育资料** | 86 条 | 汇总中学同步一遍过、天星教育金考卷与中高考专项刷题PDF网盘资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-yibianguo.html) |
@@ -41,8 +41,8 @@
 | 35 | **Blender 3D建模渲染教程** | 74 条 | 聚合Blender零基础入门建模、材质灯光、几何节点与动画实战网盘教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-blender.html) |
 | 36 | **SolidWorks机械设计教程** | 1 条 | 整理SolidWorks零件建模、装配体仿真、工程图出图与钣金设计教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-solidworks.html) |
 | 37 | **西门子PLC工控实战案例** | 17 条 | 收录西门子S7-1200/1500 PLC编程案例、博途入门视频与电气图纸资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-plc.html) |
-| 38 | **国家体育总局八段锦教学** | 93 条 | 整理标准口令版八段锦完整教学视频、跟练音频与动作要领图解合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-baduanjin.html) |
-| 39 | **硬笔毛笔书法字帖合集** | 91 条 | 汇总田英章、荆霄鹏楷书行书字帖PDF及历代经典碑帖高清扫描版。 | [前往云搜 →](https://panso.xin/hot/ziliao-shufa.html) |
+| 38 | **国家体育总局八段锦教学** | 88 条 | 整理标准口令版八段锦完整教学视频、跟练音频与动作要领图解合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-baduanjin.html) |
+| 39 | **硬笔毛笔书法字帖合集** | 86 条 | 汇总田英章、荆霄鹏楷书行书字帖PDF及历代经典碑帖高清扫描版。 | [前往云搜 →](https://panso.xin/hot/ziliao-shufa.html) |
 | 40 | **二级建造师备考资料** | 40 条 | 整理二建施工管理、法规及建筑/市政/机电实务精讲课与历年真题。 | [前往云搜 →](https://panso.xin/hot/ziliao-erjian.html) |
 | 41 | **初级会计职称备考资料** | 106 条 | 汇总初级会计实务与经济法基础高频考点笔记、刷题库与押题卷。 | [前往云搜 →](https://panso.xin/hot/ziliao-chujikuaiji.html) |
 | 42 | **税务师职业资格资料** | 84 条 | 涵盖税法一、税法二、涉税服务实务与财务会计精讲讲义网盘合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-shuiwushi.html) |
@@ -64,12 +64,12 @@
 | 58 | **新概念英语1-4全套资料** | 71 条 | 收录新概念英语一至四册高清PDF教材、英美原版音频与精讲视频课。 | [前往云搜 →](https://panso.xin/hot/ziliao-xingainian.html) |
 | 59 | **小红书自媒体运营实战** | 18 条 | 整理小红书起号定位、爆款选题模板、图文排版与变现实操课程资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-xiaohongshu.html) |
 | 60 | **ComfyUI与AI绘画实战** | 57 条 | 涵盖Stable Diffusion、ComfyUI节点工作流、电商生图与模型教程合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-comfyui.html) |
-| 61 | **Cinema 4D三维设计教程** | 90 条 | 聚合C4D建模、OC/RS渲染器实战、电商三维海报与动态视觉工程素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-c4d.html) |
+| 61 | **Cinema 4D三维设计教程** | 87 条 | 聚合C4D建模、OC/RS渲染器实战、电商三维海报与动态视觉工程素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-c4d.html) |
 | 62 | **Unity游戏开发实战教程** | 55 条 | 收录Unity C#脚本编程、2D/3D独立游戏开发全流程实战与资源包。 | [前往云搜 →](https://panso.xin/hot/ziliao-unity.html) |
 | 63 | **MySQL与Redis数据库实战** | 79 条 | 汇总MySQL索引调优、事务底层原理与Redis高并发缓存实战视频教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-mysql-redis.html) |
 | 64 | **Kubernetes云原生实战** | 63 条 | 整理K8s集群搭建、Helm部署、微服务治理与DevOps自动化运维教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-k8s.html) |
 | 65 | **MATLAB数学建模教程** | 82 条 | 收录MATLAB基础语法、数据可视化、信号处理与数模国赛美赛资料包。 | [前往云搜 →](https://panso.xin/hot/ziliao-matlab.html) |
-| 66 | **WPS高效办公实战技巧** | 90 条 | 汇集WPS文字排版、表格函数透视与演示模板等职场办公效率提升合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-wps.html) |
+| 66 | **WPS高效办公实战技巧** | 87 条 | 汇集WPS文字排版、表格函数透视与演示模板等职场办公效率提升合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-wps.html) |
 | 67 | **摄影后期Lightroom调色** | 78 条 | 整理人像风光摄影构图、Lightroom/Capture One调色预设与修图教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-lightroom.html) |
 | 68 | **吉他零基础自学教程谱** | 19 条 | 收录民谣吉他弹唱入门视频、指弹技巧课程与热门流行歌曲高清吉他谱。 | [前往云搜 →](https://panso.xin/hot/ziliao-jita.html) |
 | 69 | **钢琴零基础入门与曲谱** | 39 条 | 汇总拜厄、车尔尼、哈农练习曲教学视频与经典流行钢琴五线谱简谱合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-gangqin.html) |
