@@ -35,7 +35,7 @@
 | 29 | **2026高考真题与押题卷** | 72 条 | 汇总全国卷与新高考语数英物化生政史地历年真题及清北学霸笔记。 | [前往云搜 →](https://panso.xin/hot/ziliao-gaokao.html) |
 | 30 | **2026中考真题与复习资料** | 40 条 | 收录初中全科同步精讲、中考压轴题专项突破与模拟试卷PDF网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhongkao.html) |
 | 31 | **日语JLPT N1-N5学习资料** | 5 条 | 整理新版标日、大家的日语教材音频、JLPT N1/N2真题与语法高频汇总。 | [前往云搜 →](https://panso.xin/hot/ziliao-riyu.html) |
-| 32 | **Go语言后端开发教程** | 73 条 | 精选Golang高并发编程、Gin/Gorm框架、微服务与云原生实战教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-golang.html) |
+| 32 | **Go语言后端开发教程** | 70 条 | 精选Golang高并发编程、Gin/Gorm框架、微服务与云原生实战教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-golang.html) |
 | 33 | **Linux运维与Docker教程** | 68 条 | 涵盖Linux命令行、Shell脚本、Docker容器与Kubernetes集群部署教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-linux.html) |
 | 34 | **Excel函数公式与透视表** | 85 条 | 汇集Excel常用函数公式、数据透视表、VBA自动化办公与财务报表模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-excel.html) |
 | 35 | **Blender 3D建模渲染教程** | 74 条 | 聚合Blender零基础入门建模、材质灯光、几何节点与动画实战网盘教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-blender.html) |
@@ -64,7 +64,7 @@
 | 58 | **新概念英语1-4全套资料** | 71 条 | 收录新概念英语一至四册高清PDF教材、英美原版音频与精讲视频课。 | [前往云搜 →](https://panso.xin/hot/ziliao-xingainian.html) |
 | 59 | **小红书自媒体运营实战** | 17 条 | 整理小红书起号定位、爆款选题模板、图文排版与变现实操课程资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-xiaohongshu.html) |
 | 60 | **ComfyUI与AI绘画实战** | 57 条 | 涵盖Stable Diffusion、ComfyUI节点工作流、电商生图与模型教程合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-comfyui.html) |
-| 61 | **Cinema 4D三维设计教程** | 90 条 | 聚合C4D建模、OC/RS渲染器实战、电商三维海报与动态视觉工程素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-c4d.html) |
+| 61 | **Cinema 4D三维设计教程** | 89 条 | 聚合C4D建模、OC/RS渲染器实战、电商三维海报与动态视觉工程素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-c4d.html) |
 | 62 | **Unity游戏开发实战教程** | 56 条 | 收录Unity C#脚本编程、2D/3D独立游戏开发全流程实战与资源包。 | [前往云搜 →](https://panso.xin/hot/ziliao-unity.html) |
 | 63 | **MySQL与Redis数据库实战** | 79 条 | 汇总MySQL索引调优、事务底层原理与Redis高并发缓存实战视频教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-mysql-redis.html) |
 | 64 | **Kubernetes云原生实战** | 63 条 | 整理K8s集群搭建、Helm部署、微服务治理与DevOps自动化运维教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-k8s.html) |
