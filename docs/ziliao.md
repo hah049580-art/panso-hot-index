@@ -1,4 +1,4 @@
-# 考研考公与编程学习资料 — 云搜 (panso.xin) 百度网盘与夸克网盘合集（2026-12-31 更新）
+# 考研考公与编程学习资料 — 云搜 (panso.xin) 百度网盘与夸克网盘合集（2027-01-01 更新）
 
 > 返回 [索引首页](../README.md) · 直达官网频道：[**考研考公与编程学习资料**](https://panso.xin/hot/ziliao.html) · [立即全网搜索](https://panso.xin/)
 
@@ -61,7 +61,7 @@
 | 55 | **2026考研408计算机统考** | 76 条 | 聚合数据结构、计组、操作系统与计算机网络王道精讲视频与真题解析。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-408.html) |
 | 56 | **2026考研199管综真题资料** | 26 条 | 整理管理类联考数学、逻辑与写作历年真题、精讲讲义与冲刺押题卷。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-199.html) |
 | 57 | **2026专升本全科复习资料** | 77 条 | 汇总各省统招专升本英语、高数、语文与计算机历年真题及网课合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhuanshengben.html) |
-| 58 | **新概念英语1-4全套资料** | 71 条 | 收录新概念英语一至四册高清PDF教材、英美原版音频与精讲视频课。 | [前往云搜 →](https://panso.xin/hot/ziliao-xingainian.html) |
+| 58 | **新概念英语1-4全套资料** | 72 条 | 收录新概念英语一至四册高清PDF教材、英美原版音频与精讲视频课。 | [前往云搜 →](https://panso.xin/hot/ziliao-xingainian.html) |
 | 59 | **小红书自媒体运营实战** | 17 条 | 整理小红书起号定位、爆款选题模板、图文排版与变现实操课程资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-xiaohongshu.html) |
 | 60 | **ComfyUI与AI绘画实战** | 57 条 | 涵盖Stable Diffusion、ComfyUI节点工作流、电商生图与模型教程合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-comfyui.html) |
 | 61 | **Cinema 4D三维设计教程** | 89 条 | 聚合C4D建模、OC/RS渲染器实战、电商三维海报与动态视觉工程素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-c4d.html) |
