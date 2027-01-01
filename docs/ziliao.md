@@ -7,7 +7,7 @@
 | 1 | **2026考研英语** | 60 条 | 涵盖考研英语一/二历年真题解析、高频词汇、长难句与作文冲刺网盘资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-yingyu.html) |
 | 2 | **2026考研政治** | 60 条 | 整理考研政治核心考点笔记、肖秀荣/腿姐冲刺背诵手册与模拟卷网盘汇总。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-zhengzhi.html) |
 | 3 | **2026考研数学** | 39 条 | 汇总考研数学一/二/三高数、线代、概率论强化课讲义与真题全集。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-shuxue.html) |
-| 4 | **2026公务员省考国考** | 27 条 | 聚合行测言语/判断/资料分析与申论范文真题百度网盘及夸克公开资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-gongwuyuan.html) |
+| 4 | **2026公务员省考国考** | 25 条 | 聚合行测言语/判断/资料分析与申论范文真题百度网盘及夸克公开资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-gongwuyuan.html) |
 | 5 | **CPA注册会计师** | 39 条 | 包含CPA会计、审计、财管、税法、经济法、战略六科讲义与题库资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-cpa.html) |
 | 6 | **中级会计职称** | 67 条 | 涵盖中级会计实务、财务管理、经济法三科精讲视频与高频考点笔记。 | [前往云搜 →](https://panso.xin/hot/ziliao-kuaiji.html) |
 | 7 | **法律职业资格考试** | 49 条 | 整理法考客观题与主观题刑法、民法、行政法等核心学科网盘复习资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-fakao.html) |
@@ -24,7 +24,7 @@
 | 18 | **Office PPT模板** | 91 条 | 汇总Word/Excel函数公式教程、年终总结与商务汇报精品PPT模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-ppt-office.html) |
 | 19 | **AutoCAD教程图纸** | 43 条 | 整理CAD建筑施工图、机械制图基础入门视频与常用图库模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-autocad.html) |
 | 20 | **PDF电子书书单** | 75 条 | 精选豆瓣高分文学、社科、经管与计算机经典EPUB/PDF电子书合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-dianzishu.html) |
-| 21 | **4K纪录片合集** | 77 条 | 聚合BBC、央视高分历史、自然与人文4K高清纪录片网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-jilupian.html) |
+| 21 | **4K纪录片合集** | 76 条 | 聚合BBC、央视高分历史、自然与人文4K高清纪录片网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-jilupian.html) |
 | 22 | **倪海厦中医经典合集** | 90 条 | 整理倪海厦天纪、人纪、黄帝内经、伤寒论与针灸大成高清视频及讲义。 | [前往云搜 →](https://panso.xin/hot/ziliao-nihaisha.html) |
 | 23 | **一遍过与天星教育资料** | 87 条 | 汇总中学同步一遍过、天星教育金考卷与中高考专项刷题PDF网盘资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-yibianguo.html) |
 | 24 | **一级建造师备考资料** | 29 条 | 涵盖一建法规、项目管理、工程经济及建筑/市政实务精讲课与历年真题。 | [前往云搜 →](https://panso.xin/hot/ziliao-yijian.html) |
@@ -34,7 +34,7 @@
 | 28 | **一级消防工程师资料** | 63 条 | 包含技术实务、综合能力、案例分析三科精讲视频与规范图解网盘合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-xiaofang.html) |
 | 29 | **2026高考真题与押题卷** | 72 条 | 汇总全国卷与新高考语数英物化生政史地历年真题及清北学霸笔记。 | [前往云搜 →](https://panso.xin/hot/ziliao-gaokao.html) |
 | 30 | **2026中考真题与复习资料** | 40 条 | 收录初中全科同步精讲、中考压轴题专项突破与模拟试卷PDF网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhongkao.html) |
-| 31 | **日语JLPT N1-N5学习资料** | 5 条 | 整理新版标日、大家的日语教材音频、JLPT N1/N2真题与语法高频汇总。 | [前往云搜 →](https://panso.xin/hot/ziliao-riyu.html) |
+| 31 | **日语JLPT N1-N5学习资料** | 3 条 | 整理新版标日、大家的日语教材音频、JLPT N1/N2真题与语法高频汇总。 | [前往云搜 →](https://panso.xin/hot/ziliao-riyu.html) |
 | 32 | **Go语言后端开发教程** | 70 条 | 精选Golang高并发编程、Gin/Gorm框架、微服务与云原生实战教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-golang.html) |
 | 33 | **Linux运维与Docker教程** | 68 条 | 涵盖Linux命令行、Shell脚本、Docker容器与Kubernetes集群部署教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-linux.html) |
 | 34 | **Excel函数公式与透视表** | 85 条 | 汇集Excel常用函数公式、数据透视表、VBA自动化办公与财务报表模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-excel.html) |
@@ -44,14 +44,14 @@
 | 38 | **国家体育总局八段锦教学** | 93 条 | 整理标准口令版八段锦完整教学视频、跟练音频与动作要领图解合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-baduanjin.html) |
 | 39 | **硬笔毛笔书法字帖合集** | 92 条 | 汇总田英章、荆霄鹏楷书行书字帖PDF及历代经典碑帖高清扫描版。 | [前往云搜 →](https://panso.xin/hot/ziliao-shufa.html) |
 | 40 | **二级建造师备考资料** | 39 条 | 整理二建施工管理、法规及建筑/市政/机电实务精讲课与历年真题。 | [前往云搜 →](https://panso.xin/hot/ziliao-erjian.html) |
-| 41 | **初级会计职称备考资料** | 106 条 | 汇总初级会计实务与经济法基础高频考点笔记、刷题库与押题卷。 | [前往云搜 →](https://panso.xin/hot/ziliao-chujikuaiji.html) |
+| 41 | **初级会计职称备考资料** | 87 条 | 汇总初级会计实务与经济法基础高频考点笔记、刷题库与押题卷。 | [前往云搜 →](https://panso.xin/hot/ziliao-chujikuaiji.html) |
 | 42 | **税务师职业资格资料** | 83 条 | 涵盖税法一、税法二、涉税服务实务与财务会计精讲讲义网盘合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-shuiwushi.html) |
 | 43 | **韩语TOPIK入门到高级** | 19 条 | 收集延世韩国语教材音频、TOPIK历年真题与日常口语跟读视频。 | [前往云搜 →](https://panso.xin/hot/ziliao-hanyu.html) |
 | 44 | **C++编程开发实战教程** | 86 条 | 精选C/C++零基础入门、STL源码、QT开发与Linux后端实战教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-cpp.html) |
 | 45 | **短视频剪辑音效素材包** | 64 条 | 汇总综艺爆笑音效、转场空镜、无版权BGM配乐与字幕预设素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-yinxiao.html) |
 | 46 | **免费商用字体打包合集** | 99 条 | 整理思源黑体、阿里巴巴普惠体、站酷系列等可商用中英文字体包。 | [前往云搜 →](https://panso.xin/hot/ziliao-ziti.html) |
 | 47 | **儿童绘本与早教启蒙** | 90 条 | 收录牛津树、RAZ分级阅读PDF音频及经典中英文儿童启蒙绘本合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-huiben.html) |
-| 48 | **中医养生与经络穴位资料** | 99 条 | 汇集黄帝内经解读、针灸推拿经络图解与日常食疗养生电子书合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhongyi.html) |
+| 48 | **中医养生与经络穴位资料** | 98 条 | 汇集黄帝内经解读、针灸推拿经络图解与日常食疗养生电子书合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhongyi.html) |
 | 49 | **跨境电商与运营实战课** | 87 条 | 整理亚马逊、TikTok与国内电商选品、广告投放及数据分析教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-dianshang.html) |
 | 50 | **计算机二级MS Office与Python** | 72 条 | 汇总全国计算机二级Office高级应用、Python与C语言真题题库及操作视频。 | [前往云搜 →](https://panso.xin/hot/ziliao-jsj-erji.html) |
 | 51 | **中级经济师备考资料** | 70 条 | 涵盖经济基础知识与工商/人力/金融实务精讲讲义与历年真题网盘合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-jingjishi.html) |
