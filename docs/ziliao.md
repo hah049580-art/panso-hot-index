@@ -1,4 +1,4 @@
-# 考研考公与编程学习资料 — 云搜 (panso.xin) 百度网盘与夸克网盘合集（2027-01-01 更新）
+# 考研考公与编程学习资料 — 云搜 (panso.xin) 百度网盘与夸克网盘合集（2027-01-02 更新）
 
 > 返回 [索引首页](../README.md) · 直达官网频道：[**考研考公与编程学习资料**](https://panso.xin/hot/ziliao.html) · [立即全网搜索](https://panso.xin/)
 
@@ -6,7 +6,7 @@
 | :---: | :--- | :---: | :--- | :--- |
 | 1 | **2026考研英语** | 60 条 | 涵盖考研英语一/二历年真题解析、高频词汇、长难句与作文冲刺网盘资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-yingyu.html) |
 | 2 | **2026考研政治** | 60 条 | 整理考研政治核心考点笔记、肖秀荣/腿姐冲刺背诵手册与模拟卷网盘汇总。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-zhengzhi.html) |
-| 3 | **2026考研数学** | 39 条 | 汇总考研数学一/二/三高数、线代、概率论强化课讲义与真题全集。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-shuxue.html) |
+| 3 | **2026考研数学** | 38 条 | 汇总考研数学一/二/三高数、线代、概率论强化课讲义与真题全集。 | [前往云搜 →](https://panso.xin/hot/ziliao-kaoyan-shuxue.html) |
 | 4 | **2026公务员省考国考** | 25 条 | 聚合行测言语/判断/资料分析与申论范文真题百度网盘及夸克公开资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-gongwuyuan.html) |
 | 5 | **CPA注册会计师** | 39 条 | 包含CPA会计、审计、财管、税法、经济法、战略六科讲义与题库资料。 | [前往云搜 →](https://panso.xin/hot/ziliao-cpa.html) |
 | 6 | **中级会计职称** | 67 条 | 涵盖中级会计实务、财务管理、经济法三科精讲视频与高频考点笔记。 | [前往云搜 →](https://panso.xin/hot/ziliao-kuaiji.html) |
@@ -35,7 +35,7 @@
 | 29 | **2026高考真题与押题卷** | 72 条 | 汇总全国卷与新高考语数英物化生政史地历年真题及清北学霸笔记。 | [前往云搜 →](https://panso.xin/hot/ziliao-gaokao.html) |
 | 30 | **2026中考真题与复习资料** | 40 条 | 收录初中全科同步精讲、中考压轴题专项突破与模拟试卷PDF网盘资源。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhongkao.html) |
 | 31 | **日语JLPT N1-N5学习资料** | 3 条 | 整理新版标日、大家的日语教材音频、JLPT N1/N2真题与语法高频汇总。 | [前往云搜 →](https://panso.xin/hot/ziliao-riyu.html) |
-| 32 | **Go语言后端开发教程** | 70 条 | 精选Golang高并发编程、Gin/Gorm框架、微服务与云原生实战教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-golang.html) |
+| 32 | **Go语言后端开发教程** | 73 条 | 精选Golang高并发编程、Gin/Gorm框架、微服务与云原生实战教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-golang.html) |
 | 33 | **Linux运维与Docker教程** | 68 条 | 涵盖Linux命令行、Shell脚本、Docker容器与Kubernetes集群部署教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-linux.html) |
 | 34 | **Excel函数公式与透视表** | 85 条 | 汇集Excel常用函数公式、数据透视表、VBA自动化办公与财务报表模板。 | [前往云搜 →](https://panso.xin/hot/ziliao-excel.html) |
 | 35 | **Blender 3D建模渲染教程** | 74 条 | 聚合Blender零基础入门建模、材质灯光、几何节点与动画实战网盘教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-blender.html) |
@@ -48,7 +48,7 @@
 | 42 | **税务师职业资格资料** | 83 条 | 涵盖税法一、税法二、涉税服务实务与财务会计精讲讲义网盘合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-shuiwushi.html) |
 | 43 | **韩语TOPIK入门到高级** | 19 条 | 收集延世韩国语教材音频、TOPIK历年真题与日常口语跟读视频。 | [前往云搜 →](https://panso.xin/hot/ziliao-hanyu.html) |
 | 44 | **C++编程开发实战教程** | 86 条 | 精选C/C++零基础入门、STL源码、QT开发与Linux后端实战教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-cpp.html) |
-| 45 | **短视频剪辑音效素材包** | 64 条 | 汇总综艺爆笑音效、转场空镜、无版权BGM配乐与字幕预设素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-yinxiao.html) |
+| 45 | **短视频剪辑音效素材包** | 63 条 | 汇总综艺爆笑音效、转场空镜、无版权BGM配乐与字幕预设素材。 | [前往云搜 →](https://panso.xin/hot/ziliao-yinxiao.html) |
 | 46 | **免费商用字体打包合集** | 99 条 | 整理思源黑体、阿里巴巴普惠体、站酷系列等可商用中英文字体包。 | [前往云搜 →](https://panso.xin/hot/ziliao-ziti.html) |
 | 47 | **儿童绘本与早教启蒙** | 90 条 | 收录牛津树、RAZ分级阅读PDF音频及经典中英文儿童启蒙绘本合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-huiben.html) |
 | 48 | **中医养生与经络穴位资料** | 98 条 | 汇集黄帝内经解读、针灸推拿经络图解与日常食疗养生电子书合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-zhongyi.html) |
