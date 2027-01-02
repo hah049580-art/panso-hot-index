@@ -69,7 +69,7 @@
 | 63 | **MySQL与Redis数据库实战** | 79 条 | 汇总MySQL索引调优、事务底层原理与Redis高并发缓存实战视频教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-mysql-redis.html) |
 | 64 | **Kubernetes云原生实战** | 63 条 | 整理K8s集群搭建、Helm部署、微服务治理与DevOps自动化运维教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-k8s.html) |
 | 65 | **MATLAB数学建模教程** | 82 条 | 收录MATLAB基础语法、数据可视化、信号处理与数模国赛美赛资料包。 | [前往云搜 →](https://panso.xin/hot/ziliao-matlab.html) |
-| 66 | **WPS高效办公实战技巧** | 90 条 | 汇集WPS文字排版、表格函数透视与演示模板等职场办公效率提升合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-wps.html) |
+| 66 | **WPS高效办公实战技巧** | 91 条 | 汇集WPS文字排版、表格函数透视与演示模板等职场办公效率提升合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-wps.html) |
 | 67 | **摄影后期Lightroom调色** | 78 条 | 整理人像风光摄影构图、Lightroom/Capture One调色预设与修图教程。 | [前往云搜 →](https://panso.xin/hot/ziliao-lightroom.html) |
 | 68 | **吉他零基础自学教程谱** | 19 条 | 收录民谣吉他弹唱入门视频、指弹技巧课程与热门流行歌曲高清吉他谱。 | [前往云搜 →](https://panso.xin/hot/ziliao-jita.html) |
 | 69 | **钢琴零基础入门与曲谱** | 36 条 | 汇总拜厄、车尔尼、哈农练习曲教学视频与经典流行钢琴五线谱简谱合集。 | [前往云搜 →](https://panso.xin/hot/ziliao-gangqin.html) |
